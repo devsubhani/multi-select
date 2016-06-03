@@ -1,3 +1,5 @@
 .DS_Store
 test.html
 js/test.js
+config.bat
+node_modules
